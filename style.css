@@ -1,0 +1,41 @@
+body{
+    background-color: lightyellow;
+    font-family: Comic Sans MS, cursive;
+    text-align: center;
+}
+
+h1{
+    color: blue;
+    background-color: pink;
+    border: 3px dotted red;
+    padding: 10px;
+}
+
+input{
+    border: 2px solid green;
+    padding: 5px;
+    margin: 7px;
+    background-color: lightcyan;
+}
+
+button{
+    background-color: orange;
+    border: 2px dashed purple;
+    font-size: 20px;
+    padding: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: lightgreen;
+}
+
+h3{
+    color: darkred;
+    font-size: 24px;
+    border: 2px solid black;
+    display: inline-block;
+    padding: 5px;
+    background-color: lightblue;
+}
